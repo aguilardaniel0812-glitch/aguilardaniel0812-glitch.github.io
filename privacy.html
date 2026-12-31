@@ -23,20 +23,22 @@ hr{border:0;border-top:2px solid #ffb627;margin:36px 0}nav{margin-top:28px;font-
 <h2>What it accesses</h2>
 <ul><li>The basic public details of the connected channel, such as its ID, name and handle.</li>
 <li>An authorization token, issued by Google after the channel owner gives consent. ShortsFactory never sees the Google password.</li>
-<li>Public information about YouTube videos, which we look at when researching topics.</li></ul>
+<li>Public information about YouTube videos, which we look at when researching topics.</li>
+<li>Statistics of our own channels and videos: subscribers, views, likes and comment counts.</li></ul>
 <h2>How it uses that data</h2>
-<ul><li>To check that the connected channel is the right one.</li><li>To upload our own videos, with their titles and descriptions, after we approve them.</li></ul>
+<ul><li>To check that the connected channel is the right one.</li><li>To upload our own videos, with their titles and descriptions, after we approve them.</li><li>To see how our own videos perform and decide what to make next.</li></ul>
 <p>It does not use this data for advertising, profiling or training artificial intelligence models.</p>
 <h2>What it stores</h2>
 <ul><li>The authorization token, in a file on our own computer that is restricted to our user account.</li>
 <li>A local record of the videos it uploads: video ID, channel handle and date.</li>
-<li>Public YouTube video information, for no more than 28 days.</li></ul>
+<li>Public YouTube video information, for no more than 28 days.</li>
+<li>Only the latest reading of our own YouTube statistics, refreshed daily and deleted after 28 days without a refresh.</li></ul>
 <h2>Instagram and Facebook</h2>
 <p>This section applies once we connect our own Instagram accounts and Facebook Pages, through Meta's official APIs. ShortsFactory then accesses only our two Instagram professional accounts and the two Facebook Pages linked to them.</p>
-<ul><li>It accesses: the name and ID of each Page, and the username and ID of each Instagram account.</li>
-<li>It uses them to check that the connected account is the right one, and to publish our own videos after we approve them.</li>
-<li>It stores, only on our own computer: each account's or Page's access token and ID, and a record of the videos it publishes (post ID, account or Page name, and date).</li>
-<li>It does not collect data about followers, commenters or any other person.</li></ul>
+<ul><li>It accesses: the name and ID of each Page, the username and ID of each Instagram account, and aggregate statistics of our own accounts and videos, such as views, average watch time and follower counts.</li>
+<li>It uses them to check that the connected account is the right one, to publish our own videos after we approve them, and to see how they perform.</li>
+<li>It stores, only on our own computer: each account's or Page's access token and ID, and a record of the videos it publishes (post ID, account or Page name, and date), and the latest reading of those statistics.</li>
+<li>It does not collect data that identifies followers, commenters or any other person.</li></ul>
 <h2>Sharing</h2>
 <p>We do not sell this data or share it with third parties. Each token is sent only to the company that issued it, Google or Meta, to use the services described here.</p>
 <h2>Cookies and advertising</h2>
